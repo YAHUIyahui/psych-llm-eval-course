@@ -469,7 +469,7 @@ def render_index(lessons, site: bool = False) -> str:
         for l in ls:
             base = f"lessons/{l.folder}"
             nb = (f'<span title="在课程包里打开">notebook 在课程包</span>' if site else f'<a href="{base}/notebook.ipynb">notebook</a>')
-            sheet = "" if site else f'<a href="{base}/README.md">学习单</a>'
+            sheet = f'<a href="{base}/sheet.html">学习单</a>' if site else f'<a href="{base}/README.md">学习单</a>'
             items.append(f'''<li><span class="n">D{l.day:02d}</span><span class="t"><a href="{base}/slides.html">{esc(cjk_punct(l.title))}</a><span class="chip">{esc(TRACK_LABEL[l.track])}</span></span>
 <span class="links"><a href="{base}/slides.html">幻灯片</a>{nb}{sheet}<input type="checkbox" id="done-{l.day}" aria-label="第 {l.day} 天已完成"></span></li>''')
         blocks.append(f'<section class="week"><h2>{esc(name)}</h2><p class="wsub">{esc(cjk_punct(sub))}</p><ul class="days">{"".join(items)}</ul></section>')

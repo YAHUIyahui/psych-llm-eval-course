@@ -7,6 +7,9 @@ authors:
     given-names: Yahui
     orcid: "https://orcid.org/0000-0001-9354-8507"
 version: 1.0.0
+license:
+  - CC-BY-4.0
+  - MIT
 date-released: 2026-10-14
 keywords:
   - LLM evaluation

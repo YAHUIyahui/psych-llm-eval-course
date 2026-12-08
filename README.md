@@ -110,6 +110,6 @@ build/                生成与核对课程材料的脚本(修改课程时用,�
 
 ## 引用与版权
 
-引用信息见 [`CITATION.cff`](CITATION.cff)。版权所有 © 2026 王雅慧。公开发布前会补充开源许可证。
+引用信息见 [`CITATION.cff`](CITATION.cff)。版权所有 © 2026 王雅慧。课程材料采用 [CC BY 4.0](LICENSE.md) 许可，代码采用 [MIT](LICENSE-CODE) 许可。
 
 发现错误或想改进内容，见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。

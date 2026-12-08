@@ -1,0 +1,21 @@
+{
+  "title": "Evaluating Psychology LLMs and Agents: A 28-Day Course",
+  "upload_type": "lesson",
+  "description": "A 28-day open course for researchers with a psychology background. It applies psychometrics and experimental design to the evaluation of mental health large language models and agents, including LLM-as-a-judge validation, rater models, agent evaluation and reproducibility. Each day has slides, a runnable notebook with auto-graded exercises and a reading guide. All examples come from mental health settings and all data are written or simulated for the course.",
+  "creators": [
+    {
+      "name": "Wang, Yahui",
+      "affiliation": "City University of Hong Kong",
+      "orcid": "0000-0001-9354-8507"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "LLM evaluation",
+    "LLM-as-a-judge",
+    "psychometrics",
+    "digital mental health",
+    "conversational agents",
+    "open educational resource"
+  ]
+}
